@@ -1,4 +1,4 @@
----
+chicao2023.bp@gmail.com
 items:
  - standard/standard
  - eslint/eslint
